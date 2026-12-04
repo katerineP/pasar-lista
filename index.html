@@ -155,7 +155,7 @@ td.cellc{padding:3px}
 <script>
 (function(){
 'use strict';
-var PUBLISHED_URL='https://claude.ai/artifact/K9qVUXhHit1yBTe75waoKT';
+var PUBLISHED_URL=window.location.origin + window.location.pathname;
 var $=function(s,r){return (r||document).querySelector(s)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var uid=function(){return Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3)};
